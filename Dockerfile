@@ -1,4 +1,4 @@
-FROM php:8.4.28-apache
+FROM php:8.4.29-apache
 
 # Enable Apache modules
 RUN a2enmod rewrite headers
